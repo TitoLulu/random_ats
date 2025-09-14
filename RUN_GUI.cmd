@@ -26,9 +26,11 @@ if not exist "simple_gui.py" (
 echo ✅ Starting Random ATS interface...
 echo.
 
-REM Run the GUI
-python simple_gui.py
+REM Run the GUI in background
+echo ✅ Launching Random ATS interface in background...
+start "" python simple_gui.py
 
 echo.
-echo Random ATS closed.
+echo Random ATS GUI launched! Check your system tray or taskbar.
+echo The application is now running in the background.
 pause

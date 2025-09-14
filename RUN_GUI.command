@@ -27,9 +27,12 @@ fi
 echo "✅ Starting Random ATS interface..."
 echo ""
 
-# Run the GUI
-python3 simple_gui.py
+# Run the GUI in background
+echo "✅ Launching Random ATS interface in background..."
+nohup python3 simple_gui.py > /dev/null 2>&1 &
 
 echo ""
-echo "Random ATS closed."
+echo "Random ATS GUI launched! Check your applications or dock."
+echo "The application is now running in the background."
+echo "Process ID: $!"
 read -p "Press Enter to exit..."
