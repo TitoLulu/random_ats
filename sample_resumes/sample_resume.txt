@@ -1,0 +1,16 @@
+John Doe
+Software Engineer
+
+EXPERIENCE:
+Senior Python Developer at Tech Corp (2020-2023)
+- Developed REST APIs using Python and Django
+- Worked with PostgreSQL databases
+- Implemented automated testing with pytest
+- Used Docker for containerization
+- Experience with AWS cloud services
+
+SKILLS:
+Python, Django, PostgreSQL, Docker, AWS, Git, Linux, REST APIs, Machine Learning
+
+EDUCATION:
+Bachelor's Degree in Computer Science

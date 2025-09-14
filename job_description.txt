@@ -1,0 +1,36 @@
+How you'll help us achieve it
+We’re looking for an engineer who’s independent and excited about getting things done. You'll be responsible for building and improving the ways people pay with Wave. You'll own every step of the process: from understanding the problem to shipping your solution to users to helping the customer support team resolve problems.
+
+You'll join an autonomous, cross-functional team focused on a single area of Wave's product. Each team is led by a Product Manager and an Engineering Manager or Tech Lead. We organize projects to give you as much ownership as possible. Typically, you'll be responsible for a feature or improvement end-to-end, from design through deployment.
+
+Our to-do list changes constantly, but here are some recent projects:
+
+Enabling people to use their Wave app to pay for products in stores.
+Allowing people to pay their electricity bills with Wave by integrating with electrical utility companies.
+Building an app for business owners to pay their employees' salaries using Wave.
+Allowing people to pay for their transportation on taxis, trains & buses.
+Our stack (prior experience is a strong plus, but not required):
+
+backend: Python 3 (+ mypy)
+API layer: GraphQL
+android frontend: Kotlin/Jetpack
+iOS frontend: Swift/SwiftUI
+web frontend: TypeScript/React
+database: Postgres
+infrastructure: GCP/Terraform
+orchestration: Kubernetes
+Key Details
+This is a fully remote role. Candidates must be based in one of our talent hub countries (UK, Spain, USA, Canada, Kenya and Ghana) or in one of our operating markets in Africa including Senegal, Côte d'Ivoire, or Burkina Faso.
+Wave provides a yearly $1,200 stipend to support coworking meetups with teammates.
+Remote team members are expected to travel to our operational markets (e.g. Senegal or Côte d'Ivoire) at least once a year. Exceptions apply, but we’ve found this key to understanding our users and product.
+We run performance reviews twice a year and award bonuses or promotions to strong performers who have been with the company for more than six months.
+Our salaries are competitive and are calculated using a transparent formula. For this role, depending on your level and location, we offer a salary of $96,500- $152,100 USD, plus a generous equity package.
+Major benefits:
+Subsidized health insurance for you and your dependents and retirement contributions (both vary from country to country).
+6 months of fully paid parental leave and subsidized fertility assistance.
+Flexible vacation, with most folks taking between 21-30 days exclusive of statutory holidays.
+$10,000 annual charitable donation matching.
+Requirements
+Minimum of 5 years of professional experience as a software engineer.
+Fluent in English, (bilingual in French is a big bonus!)
+Successful candidates must be willing to travel to one of our operating locations at least once per year for a minimum of 6 consecutive days.
